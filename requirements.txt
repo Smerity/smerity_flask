@@ -1,7 +1,7 @@
 Flask
 Jinja2
 Werkzeug
-Markdown==2.1.0
+Markdown==3.8.1
 Frozen-Flask
 PyYaml
 pygments
